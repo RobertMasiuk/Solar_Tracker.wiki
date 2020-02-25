@@ -1,0 +1,1 @@
+[Upgrade cover photoresistor](https://static.pokazywarka.pl/8/z/a/2cd72e8e02c98c678fe898c237119541_big.jpg?1582656334)
