@@ -1,1 +1,0 @@
-![BOX](https://static.pokazywarka.pl/e/v/s/9e8b64c8c98b06c51e71b3ef399e002b_big.jpg?1582756764)
